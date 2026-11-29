@@ -1,0 +1,20 @@
+{
+  "name": "task1-chat",
+  "version": "1.0.0",
+  "description": "Chat app on RabbitMQ: command-line client and web GUI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "service": "node --no-warnings service.js",
+    "test": "node --no-warnings --test --test-concurrency=1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "amqplib": "^2.2.0",
+    "express": "^5.3.0",
+    "ws": "^8.22.0"
+  }
+}

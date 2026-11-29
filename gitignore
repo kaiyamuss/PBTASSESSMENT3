@@ -1,0 +1,11 @@
+# Libraries: anyone can reinstall them with "npm install"
+node_modules/
+
+# The chat database (contains account password hashes and chat history)
+chat-history.db
+*.db-journal
+
+# Logs and system files
+npm-debug.log*
+.DS_Store
+Thumbs.db
